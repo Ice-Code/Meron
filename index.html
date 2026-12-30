@@ -1,42 +1,638 @@
 <!doctype html>
 <html lang="pt">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17110c">
-<meta name="description" content="Menu digital da Casa Meron: comida, bebidas e snooker.">
-<title>Casa Meron | Menu Digital</title>
-<style>
-:root{--ink:#17110c;--dark:#211811;--panel:#2a2017;--panel2:#34271b;--cream:#f4ead8;--muted:#c1b29d;--gold:#d8b16a;--green:#1d5238;--line:#5a4733;--serif:Georgia,'Times New Roman',serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--ink);color:var(--cream);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}.hero{min-height:min(780px,90vh);min-height:min(780px,90svh);position:relative;isolation:isolate;display:flex;align-items:end;overflow:hidden;background:#211811}.hero:before{content:'';position:absolute;inset:0;z-index:-2;background:url('casa-meron-restaurante-karaoke.jpg') center 55%/cover no-repeat;transform:scale(1.015)}.hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,9,6,.84) 0%,rgba(13,9,6,.48) 48%,rgba(13,9,6,.13) 100%),linear-gradient(0deg,rgba(13,9,6,.82),transparent 72%)}.hero-inner{width:min(1120px,90%);margin:0 auto;padding:90px 0 92px}.eyebrow{color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.28em;text-transform:uppercase}.hero h1{font:clamp(58px,10vw,112px)/.92 var(--serif);letter-spacing:-.045em;margin:18px 0 18px;text-shadow:0 3px 28px #0008}.hero p{font:clamp(17px,2.4vw,21px)/1.6 var(--serif);color:#f1e6d3;max-width:510px;margin:0}.hero-cta{display:inline-flex;margin-top:28px;padding:13px 20px;border:1px solid var(--gold);border-radius:2px;color:var(--cream);text-decoration:none;text-transform:uppercase;letter-spacing:.11em;font-size:11px;font-weight:700;background:#1b140c8c}.hero-cta:hover{background:var(--gold);color:var(--ink)}.nav{position:sticky;top:0;z-index:10;background:#17110cf2;border-bottom:1px solid #d8b16a55;backdrop-filter:blur(12px)}.nav-inner{width:min(1120px,94%);margin:auto;display:flex;gap:8px;overflow:auto;padding:13px 0;scrollbar-width:none}.nav-inner::-webkit-scrollbar{display:none}.nav a{flex:0 0 auto;color:var(--cream);text-decoration:none;padding:9px 14px;border:1px solid transparent;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.nav a:hover,.nav a:focus-visible{border-color:var(--gold);color:var(--gold)}main{width:min(1120px,90%);margin:auto;padding:72px 0 88px}.intro{display:flex;justify-content:space-between;align-items:end;gap:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}.intro h2{font:clamp(38px,6vw,56px)/1 var(--serif);margin:0;color:var(--cream)}.intro p{color:var(--muted);margin:12px 0 0;font-size:14px}.intro-mark{color:var(--gold);font:italic 16px var(--serif);white-space:nowrap}.category{margin:56px 0 66px}.category-head{display:flex;align-items:center;gap:15px;margin:0 0 22px}.category-head .icon{width:48px;height:48px;border:1px solid #d8b16a77;color:var(--gold);display:grid;place-items:center;font-size:22px;transform:rotate(45deg)}.category-head .icon span{transform:rotate(-45deg)}.category-head h2{font:clamp(28px,4vw,38px)/1.05 var(--serif);margin:0;color:var(--cream)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{min-height:103px;background:linear-gradient(130deg,#2a2017,#211811);border:1px solid #5a4733;padding:19px 20px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;transition:border-color .2s,transform .2s}.item:hover{border-color:var(--gold);transform:translateY(-2px)}.item h3{font:19px var(--serif);margin:0 0 7px;color:#fff7e9}.item p{font-size:13px;line-height:1.5;color:var(--muted);margin:0;max-width:390px}.price{color:var(--gold);font:700 14px ui-sans-serif,system-ui;white-space:nowrap;padding-top:3px}.note{border-left:2px solid var(--gold);padding:11px 15px;color:var(--muted);font-size:12px;margin-top:16px;background:#d8b16a0d}.snooker{min-height:310px;position:relative;isolation:isolate;overflow:hidden;background:var(--green);border:1px solid #bd9454}.snooker:before{content:'';position:absolute;inset:0;z-index:-2;background:url('casa-meron-snooker.jpg') center 54%/cover}.snooker:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,25,17,.95),rgba(15,25,17,.68) 55%,rgba(15,25,17,.3))}.snooker-content{padding:34px;max-width:700px}.snooker .category-head{margin:0 0 15px}.snooker .category-head h2{font-size:42px}.snooker p{color:#f1e8d9;line-height:1.65;margin:0;max-width:520px}.snooker-price{display:inline-block;margin-top:20px;padding:12px 16px;border:1px solid #d8b16a99;background:#17110c77;color:#f5ead6;font-size:13px}.snooker-price strong{color:var(--gold);font:20px var(--serif);margin-right:8px}.closing{border-top:1px solid var(--line);margin-top:65px;padding-top:26px;text-align:center;color:var(--muted);font:italic 17px var(--serif)}footer{background:#100c08;border-top:1px solid #d8b16a55;text-align:center;padding:34px 16px 30px;color:var(--muted);font-size:12px}footer strong{display:block;color:var(--gold);font:30px var(--serif);margin-bottom:7px}.footer-small{margin-top:12px;color:#8c7b66;font-size:11px}@media(max-width:650px){.hero{min-height:680px;min-height:78svh;align-items:end}.hero:before{background-position:54% center}.hero:after{background:linear-gradient(0deg,rgba(13,9,6,.92),rgba(13,9,6,.46) 58%,rgba(13,9,6,.15))}.hero-inner{padding:70px 0 58px}.hero h1{font-size:clamp(58px,16vw,84px)}main{padding:48px 0 60px}.intro{display:block}.intro-mark{display:block;margin-top:18px}.category{margin:42px 0 50px}.grid{grid-template-columns:1fr;gap:9px}.item{padding:17px 15px;min-height:unset}.item h3{font-size:18px}.item p{font-size:12px}.price{font-size:13px}.snooker-content{padding:25px 20px}.snooker .category-head h2{font-size:36px}.snooker-price strong{display:block;margin:0 0 4px}.closing{margin-top:48px}}
-</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17110c">
+    <meta name="description" content="Menu digital da Casa Meron: pratos, petiscos, bebidas, vinhos e snooker.">
+    <title>Casa Meron | Menu Digital</title>
+    <style>
+        :root {
+            --ink: #17110c;
+            --dark: #211811;
+            --panel: #2a2017;
+            --panel2: #34271b;
+            --cream: #f4ead8;
+            --muted: #c1b29d;
+            --gold: #d8b16a;
+            --green: #1d5238;
+            --line: #5a4733;
+            --serif: Georgia, 'Times New Roman', serif
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px
+        }
+
+        body {
+            margin: 0;
+            background: var(--ink);
+            color: var(--cream);
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif
+        }
+
+        .hero {
+            min-height: min(780px, 90vh);
+            min-height: min(780px, 90svh);
+            position: relative;
+            isolation: isolate;
+            display: flex;
+            align-items: end;
+            overflow: hidden;
+            background: #211811
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            background: url('casa-meron-restaurante-karaoke.jpg') center 55%/cover no-repeat;
+            transform: scale(1.015)
+        }
+
+        .hero:after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(90deg, rgba(13, 9, 6, .84) 0%, rgba(13, 9, 6, .48) 48%, rgba(13, 9, 6, .13) 100%), linear-gradient(0deg, rgba(13, 9, 6, .82), transparent 72%)
+        }
+
+        .hero-inner {
+            width: min(1120px, 90%);
+            margin: 0 auto;
+            padding: 90px 0 92px
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 750;
+            letter-spacing: .28em;
+            text-transform: uppercase
+        }
+
+        .hero h1 {
+            font: clamp(58px, 10vw, 112px)/.92 var(--serif);
+            letter-spacing: -.045em;
+            margin: 18px 0 18px;
+            text-shadow: 0 3px 28px #0008
+        }
+
+        .hero p {
+            font: clamp(17px, 2.4vw, 21px)/1.6 var(--serif);
+            color: #f1e6d3;
+            max-width: 510px;
+            margin: 0
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            margin-top: 28px;
+            padding: 13px 20px;
+            border: 1px solid var(--gold);
+            border-radius: 2px;
+            color: var(--cream);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: .11em;
+            font-size: 11px;
+            font-weight: 700;
+            background: #1b140c8c
+        }
+
+        .hero-cta:hover {
+            background: var(--gold);
+            color: var(--ink)
+        }
+
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: #17110cf2;
+            border-bottom: 1px solid #d8b16a55;
+            backdrop-filter: blur(12px)
+        }
+
+        .nav-inner {
+            width: min(1120px, 94%);
+            margin: auto;
+            display: flex;
+            gap: 8px;
+            overflow: auto;
+            padding: 13px 0;
+            scrollbar-width: none
+        }
+
+        .nav-inner::-webkit-scrollbar {
+            display: none
+        }
+
+        .nav a {
+            flex: 0 0 auto;
+            color: var(--cream);
+            text-decoration: none;
+            padding: 9px 14px;
+            border: 1px solid transparent;
+            font-size: 12px;
+            letter-spacing: .08em;
+            text-transform: uppercase
+        }
+
+        .nav a:hover,
+        .nav a:focus-visible {
+            border-color: var(--gold);
+            color: var(--gold)
+        }
+
+        main {
+            width: min(1120px, 90%);
+            margin: auto;
+            padding: 72px 0 88px
+        }
+
+        .intro {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 28px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .intro h2 {
+            font: clamp(38px, 6vw, 56px)/1 var(--serif);
+            margin: 0;
+            color: var(--cream)
+        }
+
+        .intro p {
+            color: var(--muted);
+            margin: 12px 0 0;
+            font-size: 14px
+        }
+
+        .intro-mark {
+            color: var(--gold);
+            font: italic 16px var(--serif);
+            white-space: nowrap
+        }
+
+        .category {
+            margin: 56px 0 66px
+        }
+
+        .category-head {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 0 0 22px
+        }
+
+        .category-head .icon {
+            width: 48px;
+            height: 48px;
+            border: 1px solid #d8b16a77;
+            color: var(--gold);
+            display: grid;
+            place-items: center;
+            font-size: 22px;
+            transform: rotate(45deg)
+        }
+
+        .category-head .icon span {
+            transform: rotate(-45deg)
+        }
+
+        .category-head h2 {
+            font: clamp(28px, 4vw, 38px)/1.05 var(--serif);
+            margin: 0;
+            color: var(--cream)
+        }
+
+        .subheading {
+            color: var(--gold);
+            font: 21px var(--serif);
+            margin: 8px 0 14px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px
+        }
+
+        .item {
+            min-height: 103px;
+            background: linear-gradient(130deg, #2a2017, #211811);
+            border: 1px solid #5a4733;
+            padding: 19px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            transition: border-color .2s, transform .2s
+        }
+
+        .item:hover {
+            border-color: var(--gold);
+            transform: translateY(-2px)
+        }
+
+        .item h3 {
+            font: 19px var(--serif);
+            margin: 0 0 7px;
+            color: #fff7e9
+        }
+
+        .item p {
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--muted);
+            margin: 0;
+            max-width: 390px
+        }
+
+        .price {
+            color: var(--gold);
+            font: 700 14px ui-sans-serif, system-ui;
+            white-space: nowrap;
+            padding-top: 3px
+        }
+
+        .note {
+            border-left: 2px solid var(--gold);
+            padding: 11px 15px;
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 16px;
+            background: #d8b16a0d
+        }
+
+        .snooker {
+            min-height: 310px;
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: var(--green);
+            border: 1px solid #bd9454
+        }
+
+        .snooker:before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            background: url('casa-meron-snooker.jpg') center 54%/cover
+        }
+
+        .snooker:after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(90deg, rgba(15, 25, 17, .95), rgba(15, 25, 17, .68) 55%, rgba(15, 25, 17, .3))
+        }
+
+        .snooker-content {
+            padding: 34px;
+            max-width: 700px
+        }
+
+        .snooker .category-head {
+            margin: 0 0 15px
+        }
+
+        .snooker .category-head h2 {
+            font-size: 42px
+        }
+
+        .snooker p {
+            color: #f1e8d9;
+            line-height: 1.65;
+            margin: 0;
+            max-width: 520px
+        }
+
+        .snooker-price {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 16px;
+            border: 1px solid #d8b16a99;
+            background: #17110c77;
+            color: #f5ead6;
+            font-size: 13px
+        }
+
+        .snooker-price strong {
+            color: var(--gold);
+            font: 20px var(--serif);
+            margin-right: 8px
+        }
+
+        .closing {
+            border-top: 1px solid var(--line);
+            margin-top: 65px;
+            padding-top: 26px;
+            text-align: center;
+            color: var(--muted);
+            font: italic 17px var(--serif)
+        }
+
+        footer {
+            background: #100c08;
+            border-top: 1px solid #d8b16a55;
+            text-align: center;
+            padding: 34px 16px 30px;
+            color: var(--muted);
+            font-size: 12px
+        }
+
+        footer strong {
+            display: block;
+            color: var(--gold);
+            font: 30px var(--serif);
+            margin-bottom: 7px
+        }
+
+        .footer-small {
+            margin-top: 12px;
+            color: #8c7b66;
+            font-size: 11px
+        }
+
+        @media(max-width:650px) {
+            .hero {
+                min-height: 680px;
+                min-height: 78svh;
+                align-items: end
+            }
+
+            .hero:before {
+                background-position: 54% center
+            }
+
+            .hero:after {
+                background: linear-gradient(0deg, rgba(13, 9, 6, .92), rgba(13, 9, 6, .46) 58%, rgba(13, 9, 6, .15))
+            }
+
+            .hero-inner {
+                padding: 70px 0 58px
+            }
+
+            .hero h1 {
+                font-size: clamp(58px, 16vw, 84px)
+            }
+
+            main {
+                padding: 48px 0 60px
+            }
+
+            .intro {
+                display: block
+            }
+
+            .intro-mark {
+                display: block;
+                margin-top: 18px
+            }
+
+            .category {
+                margin: 42px 0 50px
+            }
+
+            .subheading {
+            color: var(--gold);
+            font: 21px var(--serif);
+            margin: 8px 0 14px
+        }
+
+        .grid {
+                grid-template-columns: 1fr;
+                gap: 9px
+            }
+
+            .item {
+                padding: 17px 15px;
+                min-height: unset
+            }
+
+            .item h3 {
+                font-size: 18px
+            }
+
+            .item p {
+                font-size: 12px
+            }
+
+            .price {
+                font-size: 13px
+            }
+
+            .snooker-content {
+                padding: 25px 20px
+            }
+
+            .snooker .category-head h2 {
+                font-size: 36px
+            }
+
+            .snooker-price strong {
+                display: block;
+                margin: 0 0 4px
+            }
+
+            .closing {
+                margin-top: 48px
+            }
+        }
+    </style>
 </head>
+
 <body>
-<header class="hero"><div class="hero-inner"><div class="eyebrow">Sabores • Convívio • Boa mesa</div><h1>Casa Meron</h1><p>Entre para jantar. Fique para a conversa, um bom copo e uma partida memorável.</p><a class="hero-cta" href="#menu">Explorar o menu <span aria-hidden="true">&nbsp;↓</span></a></div></header>
-<nav class="nav" aria-label="Navegação do menu"><div class="nav-inner"><a href="#entradas">Entradas</a><a href="#pratos">Pratos principais</a><a href="#grelhados">Grelhados</a><a href="#bebidas">Bebidas</a><a href="#snooker">Snooker</a></div></nav>
-<main id="menu"><div class="intro"><div><h2>O menu da casa</h2><p>Escolha o seu favorito e aproveite o momento.</p></div><span class="intro-mark">Feito para bons encontros</span></div>
-<section class="category" id="entradas"><div class="category-head"><span class="icon"><span>🥟</span></span><h2>Para começar</h2></div><div class="grid">
-<article class="item"><div><h3>Pastéis de carne</h3><p>Pastéis crocantes, servidos com molho da casa.</p></div><span class="price">3.500 Kz</span></article>
-<article class="item"><div><h3>Asas de frango</h3><p>Asas marinadas, com toque picante e limão.</p></div><span class="price">5.000 Kz</span></article>
-<article class="item"><div><h3>Salada fresca</h3><p>Alface, tomate, pepino e molho cítrico.</p></div><span class="price">4.000 Kz</span></article>
-<article class="item"><div><h3>Batata frita</h3><p>Batatas douradas, temperadas na hora.</p></div><span class="price">3.000 Kz</span></article></div></section>
-<section class="category" id="pratos"><div class="category-head"><span class="icon"><span>🍛</span></span><h2>Pratos principais</h2></div><div class="grid">
-<article class="item"><div><h3>Muamba de galinha</h3><p>Galinha tenra com muamba, funge e acompanhamento.</p></div><span class="price">9.500 Kz</span></article>
-<article class="item"><div><h3>Calulu de peixe</h3><p>Peixe cozinhado lentamente com folhas e óleo de palma.</p></div><span class="price">10.000 Kz</span></article>
-<article class="item"><div><h3>Frango à zambeziana</h3><p>Frango grelhado com molho de coco e arroz.</p></div><span class="price">9.000 Kz</span></article>
-<article class="item"><div><h3>Prato do dia</h3><p>Uma sugestão especial preparada pela nossa cozinha.</p></div><span class="price">8.500 Kz</span></article></div></section>
-<section class="category" id="grelhados"><div class="category-head"><span class="icon"><span>🍗</span></span><h2>Grelhados & favoritos</h2></div><div class="grid">
-<article class="item"><div><h3>Costeleta grelhada</h3><p>Costeleta suculenta com batata e salada.</p></div><span class="price">11.000 Kz</span></article>
-<article class="item"><div><h3>Peixe grelhado</h3><p>Peixe do dia com arroz, batata e molho fresco.</p></div><span class="price">12.000 Kz</span></article>
-<article class="item"><div><h3>Hambúrguer da casa</h3><p>Carne, queijo, salada e molho Meron no pão tostado.</p></div><span class="price">7.500 Kz</span></article>
-<article class="item"><div><h3>Frango grelhado</h3><p>Frango marinado com arroz ou batata frita.</p></div><span class="price">8.000 Kz</span></article></div><div class="note">Acompanhamentos e disponibilidade podem variar. Consulte a equipa sobre alergénios.</div></section>
-<section class="category" id="bebidas"><div class="category-head"><span class="icon"><span>🥃</span></span><h2>Bebidas</h2></div><div class="grid">
-<article class="item"><div><h3>Sumo natural</h3><p>Sabores da época, feito na hora.</p></div><span class="price">2.500 Kz</span></article>
-<article class="item"><div><h3>Refrigerante</h3><p>Consulte os sabores disponíveis.</p></div><span class="price">1.500 Kz</span></article>
-<article class="item"><div><h3>Água mineral</h3><p>Com ou sem gás.</p></div><span class="price">1.000 Kz</span></article>
-<article class="item"><div><h3>Cerveja</h3><p>Selecção de cervejas nacionais e importadas.</p></div><span class="price">2.000 Kz</span></article>
-<article class="item"><div><h3>Café</h3><p>Expresso ou café da casa.</p></div><span class="price">1.500 Kz</span></article>
-<article class="item"><div><h3>Água tónica</h3><p>Bem fresca, servida com gelo.</p></div><span class="price">1.800 Kz</span></article></div></section>
-<section class="category" id="snooker"><div class="snooker"><div class="snooker-content"><div class="category-head"><span class="icon"><span>🎱</span></span><h2>Snooker</h2></div><p>Depois da refeição, desafie os amigos para uma partida. A mesa está à sua espera.</p><div class="snooker-price"><strong>Uma partida?</strong> Consulte a equipa para disponibilidade e tarifas.</div></div></div></section>
-<div class="closing">Uma boa noite começa à mesa.</div></main>
-<footer><strong>Casa Meron</strong>Comida boa, bons encontros e grandes partidas.<div class="footer-small">Os preços e pratos são sugestões e devem ser confirmados pelo restaurante.</div></footer>
-</body></html>
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="eyebrow">Sabores • Convívio • Boa mesa</div>
+            <h1>Casa Meron</h1>
+            <p>Entre para jantar. Fique para a conversa, um bom copo e uma noite memorável.</p>
+            <a class="hero-cta" href="#menu">Explorar o menu <span aria-hidden="true">&nbsp;↓</span></a>
+        </div>
+    </header>
+
+    <nav class="nav" aria-label="Navegação do menu">
+        <div class="nav-inner">
+            <a href="#petiscos">Petiscos</a>
+            <a href="#pratos">Pratos & grelhados</a>
+            <a href="#acompanhamentos">Acompanhamentos</a>
+            <a href="#bebidas-garrafa">Bebidas</a>
+            <a href="#sumos">Sumos & quentes</a>
+            <a href="#vinhos">Vinhos</a>
+            <a href="#shisha">Shisha</a>
+            <a href="#snooker">Snooker</a>
+        </div>
+    </nav>
+
+    <main id="menu">
+        <div class="intro">
+            <div>
+                <h2>O menu da casa</h2>
+                <p>Escolha o seu favorito e aproveite o momento.</p>
+            </div>
+            <span class="intro-mark">Feito para bons encontros</span>
+        </div>
+
+        <section class="category" id="petiscos">
+            <div class="category-head"><span class="icon"><span>🥪</span></span>
+                <h2>Petiscos & refeições ligeiras</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Omelete</h3></div><span class="price">3.000 Kz</span></article>
+                <article class="item"><div><h3>Sopa</h3></div><span class="price">2.000 Kz</span></article>
+                <article class="item"><div><h3>Tosta mista</h3></div><span class="price">1.500 Kz</span></article>
+                <article class="item"><div><h3>Tosta de atum</h3></div><span class="price">2.000 Kz</span></article>
+                <article class="item"><div><h3>Fahita de carne</h3></div><span class="price">3.000 Kz</span></article>
+                <article class="item"><div><h3>Fahita de frango</h3></div><span class="price">2.500 Kz</span></article>
+                <article class="item"><div><h3>Fahita mista</h3></div><span class="price">3.200 Kz</span></article>
+                <article class="item"><div><h3>Hambúrguer</h3></div><span class="price">3.500 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="pratos">
+            <div class="category-head"><span class="icon"><span>🍽️</span></span>
+                <h2>Pratos & grelhados</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Pizza média</h3></div><span class="price">9.500 Kz</span></article>
+                <article class="item"><div><h3>Pizza familiar</h3></div><span class="price">11.500 Kz</span></article>
+                <article class="item"><div><h3>Franguite</h3></div><span class="price">6.500 Kz</span></article>
+                <article class="item"><div><h3>Pica-pau</h3></div><span class="price">4.800 Kz</span></article>
+                <article class="item"><div><h3>Chouriço</h3></div><span class="price">6.000 Kz</span></article>
+                <article class="item"><div><h3>Meio frango</h3></div><span class="price">7.000 Kz</span></article>
+                <article class="item"><div><h3>Bitoque</h3></div><span class="price">8.000 Kz</span></article>
+                <article class="item"><div><h3>Maminha ao alho</h3></div><span class="price">9.000 Kz</span></article>
+                <article class="item"><div><h3>Peito alto</h3></div><span class="price">7.000 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="acompanhamentos">
+            <div class="category-head"><span class="icon"><span>🍟</span></span>
+                <h2>Acompanhamentos & extras</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Dose de batata</h3></div><span class="price">1.000 Kz</span></article>
+                <article class="item"><div><h3>Dose de arroz</h3></div><span class="price">1.000 Kz</span></article>
+                <article class="item"><div><h3>Dose de alho</h3></div><span class="price">1.500 Kz</span></article>
+                <article class="item"><div><h3>Pão carcaça</h3></div><span class="price">300 Kz</span></article>
+                <article class="item"><div><h3>Ovo</h3></div><span class="price">500 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="bebidas-garrafa">
+            <div class="category-head"><span class="icon"><span>🍾</span></span>
+                <h2>Bebidas em garrafa</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Cuca, Booster, Eka e Nocal</h3></div><span class="price">600 Kz</span></article>
+                <article class="item"><div><h3>Gasosa</h3></div><span class="price">700 Kz</span></article>
+                <article class="item"><div><h3>Água</h3></div><span class="price">400 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="bebidas-lata">
+            <div class="category-head"><span class="icon"><span>🥤</span></span>
+                <h2>Bebidas em lata</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Cuca, Eka, Nocal e Doppel</h3></div><span class="price">1.000 Kz</span></article>
+                <article class="item"><div><h3>Booster</h3></div><span class="price">1.200 Kz</span></article>
+                <article class="item"><div><h3>Smirnoff</h3></div><span class="price">1.700 Kz</span></article>
+                <article class="item"><div><h3>Água tónica</h3></div><span class="price">1.000 Kz</span></article>
+                <article class="item"><div><h3>Speed</h3></div><span class="price">750 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="sumos">
+            <div class="category-head"><span class="icon"><span>🍹</span></span>
+                <h2>Sumos, café & chá</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Café</h3></div><span class="price">1.200 Kz</span></article>
+                <article class="item"><div><h3>Chá</h3></div><span class="price">1.200 Kz</span></article>
+                <article class="item"><div><h3>Chá de gengibre</h3></div><span class="price">1.500 Kz</span></article>
+                <article class="item"><div><h3>Sumo natural com gengibre</h3></div><span class="price">4.200 Kz</span></article>
+                <article class="item"><div><h3>Sumo mix com mel</h3></div><span class="price">3.800 Kz</span></article>
+                <article class="item"><div><h3>Sumo natural de maracujá</h3></div><span class="price">4.000 Kz</span></article>
+                <article class="item"><div><h3>Sumo natural de melancia</h3></div><span class="price">3.000 Kz</span></article>
+                <article class="item"><div><h3>Sumo natural de ananás</h3></div><span class="price">3.500 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="vinhos">
+            <div class="category-head"><span class="icon"><span>🍷</span></span>
+                <h2>Vinhos</h2>
+            </div>
+            <h3 class="subheading">Vinho a copo</h3>
+            <div class="grid">
+                <article class="item"><div><h3>Taça de vinho</h3></div><span class="price">1.700 Kz</span></article>
+            </div>
+            <h3 class="subheading" style="margin-top:30px">Garrafas de vinho</h3>
+            <div class="grid">
+                <article class="item"><div><h3>Papa Figo</h3></div><span class="price">18.000 Kz</span></article>
+                <article class="item"><div><h3>Pias</h3></div><span class="price">10.000 Kz</span></article>
+                <article class="item"><div><h3>Afinado</h3></div><span class="price">10.000 Kz</span></article>
+                <article class="item"><div><h3>Silk Space</h3></div><span class="price">15.500 Kz</span></article>
+                <article class="item"><div><h3>Alameba</h3></div><span class="price">10.000 Kz</span></article>
+                <article class="item"><div><h3>SB</h3></div><span class="price">15.000 Kz</span></article>
+                <article class="item"><div><h3>Enólogo</h3></div><span class="price">12.000 Kz</span></article>
+                <article class="item"><div><h3>Marquês e Borba</h3></div><span class="price">13.000 Kz</span></article>
+                <article class="item"><div><h3>Cavalo Branco</h3></div><span class="price">12.000 Kz</span></article>
+                <article class="item"><div><h3>JP</h3></div><span class="price">12.000 Kz</span></article>
+                <article class="item"><div><h3>Mabanga</h3></div><span class="price">13.000 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="shisha">
+            <div class="category-head"><span class="icon"><span>💨</span></span>
+                <h2>Shisha & acessórios</h2>
+            </div>
+            <div class="grid">
+                <article class="item"><div><h3>Shisha</h3></div><span class="price">12.000 Kz</span></article>
+                <article class="item"><div><h3>Recarga da shisha</h3></div><span class="price">7.000 Kz</span></article>
+                <article class="item"><div><h3>Carvão da shisha</h3></div><span class="price">2.000 Kz</span></article>
+                <article class="item"><div><h3>Boquilha da shisha</h3><p>Preço sob consulta.</p></div><span class="price">—</span></article>
+                <article class="item"><div><h3>Maço de cigarros</h3></div><span class="price">2.500 Kz</span></article>
+            </div>
+        </section>
+
+        <section class="category" id="snooker">
+            <div class="snooker">
+                <div class="snooker-content">
+                    <div class="category-head"><span class="icon"><span>🎱</span></span>
+                        <h2>Snooker</h2>
+                    </div>
+                    <p>Depois da refeição, desafie os amigos para uma partida. A mesa está à sua espera.</p>
+                    <div class="snooker-price"><strong>Uma partida?</strong> Consulte a equipa para disponibilidade e tarifas.</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="note">Os preços estão indicados em kwanzas (Kz). Para informações sobre disponibilidade, ingredientes ou produtos sem preço indicado, consulte a equipa da Casa Meron.</div>
+        <div class="closing">Uma boa noite começa à mesa.</div>
+    </main>
+
+    <footer>
+        <strong>Casa Meron</strong>
+        Comida boa, bons encontros e grandes partidas.
+        <div class="footer-small">A Casa Meron reserva-se o direito de actualizar os preços e a disponibilidade dos produtos.</div>
+    </footer>
+</body>
+
+</html>
